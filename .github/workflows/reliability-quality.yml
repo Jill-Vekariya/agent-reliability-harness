@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Install pinned environment
         run: |
-          python3 -m pip install uv==0.12.23
+          python3 -m pip install uv==0.13.7
           uv python install 3.12.16
           uv sync --frozen --group dev
       - name: Lint quality contributions
