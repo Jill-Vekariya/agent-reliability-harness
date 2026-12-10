@@ -5,7 +5,7 @@ x-runtime: &runtime
     dockerfile: Dockerfile.workflow
     target: runtime
     args:
-      BASE_IMAGE: ${ARH_WORKFLOW_BASE_IMAGE:-python:3.12.15-slim-trixie@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704}
+      BASE_IMAGE: ${ARH_WORKFLOW_BASE_IMAGE:-python:3.12.16-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016}
       SOURCE_REVISION: ${ARH_WORKFLOW_SOURCE_REVISION:-uncommitted}
       SOURCE_DIGEST: ${ARH_WORKFLOW_SOURCE_DIGEST:-unrecorded}
   init: true
@@ -103,7 +103,7 @@ services:
       dockerfile: Dockerfile.workflow
       target: checks
       args:
-        BASE_IMAGE: ${ARH_WORKFLOW_BASE_IMAGE:-python:3.12.15-slim-trixie@sha256:a0f57064cbdcd6285fa45f51237ab0b35ea8ebaed06a1f5973e89e19dfb86704}
+        BASE_IMAGE: ${ARH_WORKFLOW_BASE_IMAGE:-python:3.12.16-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016}
         SOURCE_REVISION: ${ARH_WORKFLOW_SOURCE_REVISION:-uncommitted}
         SOURCE_DIGEST: ${ARH_WORKFLOW_SOURCE_DIGEST:-unrecorded}
     profiles: [checks]

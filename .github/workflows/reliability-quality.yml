@@ -22,7 +22,7 @@ jobs:
       - name: Install pinned environment
         run: |
           python3 -m pip install uv==0.12.23
-          uv python install 3.12.15
+          uv python install 3.12.16
           uv sync --frozen --group dev
       - name: Lint quality contributions
         run: uv run ruff check src/agent_reliability/quality.py tests/quality
