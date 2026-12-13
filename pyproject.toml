@@ -6,7 +6,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
   "pydantic==2.14.4", "PyYAML==6.0.3", "openai==2.54.0",
   "streamlit==1.68.0", "matplotlib==3.11.2",
-  "opentelemetry-sdk==1.45.3", "sqlglot==30.37.0",
+  "opentelemetry-sdk==1.46.1", "sqlglot==30.40.0",
 ]
 
 [dependency-groups]
@@ -24,9 +24,9 @@ arh = "agent_reliability.cli:main"
 
 [project.optional-dependencies]
 workflow = [
-    "fastapi==0.165.1",
-    "psycopg[binary]==3.3.9",
-    "uvicorn==0.55.0",
+    "fastapi==0.166.0",
+    "psycopg[binary]==3.3.10",
+    "uvicorn==0.56.0",
 ]
 
 [tool.pytest.ini_options]
